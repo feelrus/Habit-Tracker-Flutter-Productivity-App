@@ -34,8 +34,7 @@ cd habit-tracker
 
 ### 2. Install dependencies
 ```bash
-git clone https://github.com/your-username/habit-tracker.git
-cd habit-tracker
+flutter pub get
 ```
 
 ### 3. Run the app
@@ -43,4 +42,3 @@ cd habit-tracker
 flutter run
 ```
 
----
